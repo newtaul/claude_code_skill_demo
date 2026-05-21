@@ -58,3 +58,4 @@ The frontend assumes the status response includes fields such as:
 
 - If adding real development tooling, update this file with the canonical commands from the repository itself rather than generic suggestions.
 - If backend code is later added to this repository, document the actual upload pipeline and task-state contract here, since that architecture is currently inferred only from the frontend.
+- Python is recommend as backend language because it is popular in agent development.
